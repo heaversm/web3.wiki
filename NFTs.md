@@ -1,0 +1,49 @@
+# NFTs
+
+**Non-Fungible Tokens**: Unique tokens that are "minted", e.g. those created by the ERC-721 and ERC-1155 standard on Etherum.
+
+**Fungible Tokens**: Non-distinct tokens that are mined (e.g. Bitcoin, or Ethereum ERC-20)
+
+## Description
+NFTs represent verifiably scarce, portable, and programmable pieces of digital property. 
+
+NFTs are:
+- Unique
+- Provably Scarce
+- Indivisible - Cannot be fractional (normally)
+- Transferable
+
+
+## Uses
+
+An NFT can be:
+- a share of stock, 
+- a digital item in an experience (virtual sword in a MMORPG)
+- a profile picture on social media (BAYC, CryptoPunks), 
+- a new digital art piece (Beeple / Grimes, 
+- music / music videos (e.g. new Deadmau5 track)
+- a plot of land in the metaverse (e.g. Virtual real estate in Decentraland)
+- your data record on Facebook (or a tweet by Dallas Mavericks owner and entrepreneur Mark Cuban). 
+- a digital receipt for physical property
+- a collectible (NBA virtual trading cards)
+- collateral in lending and borrowing ([AAVE](https://aave.com/), [Compound](https://compound.finance/))
+
+
+## Rationale
+If a big part of our future lives are spent living in global, virtual, interconnected worlds (the metaverse), **NFTs are the primary building blocks** for everything in that world. You don’t want to live in a virtual world where your entire identity is at the mercy of a Big Tech cancellation tribunal. This is intuitive if you’ve ever switched social media platforms and had to build back an audience and reputation from zero. Or if you’ve ever purchased virtual goods in a game, but then realized that the game maker controls all of the trading rules, and you can’t sell the goods you’ve earned or take them elsewhere.
+
+### Status
+- Being a CryptoPunk owner as a crypto-native is the equivalent of being an Augusta National member as an old-school business person. Of course you are willing to spend a lot of money on something like a CryptoPunk: **It’s your face to the digital world**.
+
+## Issues
+#####  Expensive for all but the early adopters
+ It will take time to get NFT fractionalization right, and I predict we’ll see some seismic blowups from projects that overestimate the value of their collateral
+
+ ### Advancements
+
+**Integrated Minting in Creation Tools** 
+Adobe is launching a feature in Photoshop to [create an image as an NFT](https://helpx.adobe.com/photoshop/using/identity-provenance-nfts.html), which will add attribution information to the image. The software company is partnering with NFT marketplaces OpenSea, KnownOrigin, Rarible, and SuperRare to display the credentials.
+
+
+## Links
+- [Opensea](https://opensea.io/)
