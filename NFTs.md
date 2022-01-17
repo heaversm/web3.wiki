@@ -44,6 +44,11 @@ If a big part of our future lives are spent living in global, virtual, interconn
 **Integrated Minting in Creation Tools** 
 Adobe is launching a feature in Photoshop to [create an image as an NFT](https://helpx.adobe.com/photoshop/using/identity-provenance-nfts.html), which will add attribution information to the image. The software company is partnering with NFT marketplaces OpenSea, KnownOrigin, Rarible, and SuperRare to display the credentials.
 
+**Robust Filtering**
+NFT assets can be filtered by their attributes - what they wear, how they look, their race, the style in which they are drawn, etc.
+
+**Interoperability**
+The NFT can be used across different environments and experiences.
 
 ## Links
 - [Opensea](https://opensea.io/)

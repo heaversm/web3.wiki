@@ -16,6 +16,11 @@ Ethereum’s top three revenue producing apps in the past quarter:
 - Interoperability (portable goods, identities, IP);
 - User-driven evolution (content and experiences are created and curated openly vs. through a central company).
 
+##### Interoperability
+
+• Participants are able to take their skins, vehicles and goods to other virtual worlds, e.g. [the dematerialised](https://thedematerialised.com/shop)
+
+
 
 ## Loot
 [Loot](https://twitter.com/dhof/status/1431316631934967815?s=20), from Vine creator Dom Hoffman is 8,000 NFTs full of words that depict “randomized adventurer gear.” Short sword, divine robe of the fox, etc., divided into "bags". It's like a deck of cards - with ingenuity it becomes the foundation for thousands of games.

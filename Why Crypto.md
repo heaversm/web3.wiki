@@ -20,6 +20,7 @@
 - **Artists can monetize their work without middlemen**. Crypto has created a market for digital art.
 - They give a bank account to billions of unbanked people.
 - They provide an exit from defunct currency systems such as in Venezuela.  
+- "Crypto wants power to be perfectly fluid, accruing to contributors according to their value to the community" ([source](https://www.readthegeneralist.com/briefing/opensea)). "The crypto world is skeptical of rent-seeking entities. Organizations that do not provide continuous value and effort, earning under the same rules as every other participant, are often considered compromised. Crypto wants wealth to be fluid, rewarding sustained value creation. Radically, crypto considers users to be essential parts of the value creation rather than consumers of it."
 
 
 ### Business Case

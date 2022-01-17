@@ -7,6 +7,9 @@
 	- creator tools
 	- community-oriented business models
 	- decentralized identity management / reputation management systems
+	- NFT spec development
+		- implement a description of the asset that is unchangeable
+		- add ability to confirm that an asset is correct
 - **DAO tooling** - An existential need right now across crypto communities, where voter apathy is reaching crisis levels and investments are taking far too long to process.
 - **inter-protocol bridges** - Blockchain ecosystems remain divided, with limited transportation systems or international trading arrangements. Today there is still no scalable, decentralized, widely integrated protocol that moves value and data between blockchains without relying on trusted third parties. Instead users mostly rely on centralized intermediaries like exchanges and custodians to move value between blockchains, exposing them to **custodial risks and seizure/censorship risks**.
 - **Standards** - without standards, crypto faces regulation, and investments will leave to places with less regulations. Should advocate for:
@@ -45,3 +48,8 @@
 
 - how effectively can individuals decentralize?
 - how well can individuals govern the open internet?
+
+
+## Opportunities
+
+- We should accept the premise that people will not run their own servers by designing systems that can distribute trust without having to distribute infrastructure
