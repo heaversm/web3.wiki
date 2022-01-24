@@ -20,8 +20,16 @@
 - [Flamingo](https://flamingodao.xyz/)
 - Friends with Benefits
 
+## Defi
+
+- [Teleportr](https://portr.xyz/) - Reduce gas fees to Optimism network through optimistic rollup
+- [Ethereum Gas Charts](https://ethereumprice.org/gas/) - When gas prices are high
+- [Defi Saver](https://defisaver.com/) - track all your DeFi positions from one place
+- [Chain.link](https://chainid.link/?network=optimism) - Automates network integration into a wallet(like optimism to metamask)
+
 ## Alternatives
 
 ### Data Storage
 
 [Solid](https://solidproject.org/) - Store data in decentralized data pods, grant privileged access. From Tim Berners Lee.
+

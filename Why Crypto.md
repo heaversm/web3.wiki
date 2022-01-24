@@ -1,9 +1,14 @@
 # Why Crypto?
 
 ### Social Case
-- **Ownership shifts from companies to users** of the network.
+- **Ownership shifts from companies to users** of the network. Shared protocols (TCP/IP, HTTP, SMTP, etc.) produced immeasurable amounts of value, but most of it got captured and re-aggregated on top at the applications layer, largely in the form of data (think Google, Facebook and so on). [Source]([https://www.usv.com/writing/2016/08/fat-protocols/](https://www.usv.com/writing/2016/08/fat-protocols/))
 - **Incentives are built into the blockchain** - your stake and your voting rights for creation
 - **Democratized management** and the intrinsic capability to break down monopolistic effect (via decentralization, open-source).
+-
+>There's a big difference between having a right or a freedom that you could execute if you had bothered educating yourself well enough, and the inability at a very basic and fundamental level of doing something because you lack the inclusion in an exclusive group. If I educate myself well enough on material that is freely available, and that's all that is required to become a co-provider of the service, then that is a free service. 
+
+[Gavin Wood](https://www.wired.com/story/web3-gavin-wood-interview/)
+
 - **Less middlemen** (important for people like artists)
 - **We are incentivized for handing over our data** (e.g. [Brave](https://basicattentiontoken.org/)'s payments for ad targeting) - before it was handed over for Likes and Hearts.
 - **Incentivizes cooperation**: We should want as many people as possible to go do useful and original things with your ideas as possible. Capitalism / Web2 gets in the way of that.

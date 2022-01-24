@@ -17,3 +17,9 @@ DAOs are fluid online communities whose assets are managed by the community’s 
 **Voter apathy and collusion** - [Orca Protocol](https://showcase.ethglobal.com/marketmake/orca-protocol) is working on one of the cooler implementations I’ve seen. They leverage NFTs as access tokens that give members to a “pod” some discrete responsibilities and DAO treasury rights. It’s really as simple as electing sub-committees and holding them accountable for results on a periodic basis.
 
 **Diversity** - By design DAOs reward the early adopters and “in-crowd” first. That they formalize what we already know about governance: those with the money make the rules. Giving communities better treasury analytics could greatly improve their governance decision making process.
+
+[DISCO]([If I Only had a Heart: a DisCO Manifesto](https://disco.coop/manifesto/)): A Feminist Alternative to DAOs
+
+## Social 
+
+[DeSo](https://www.deso.org/) - Decentralized social blockchain. Social applications generate a lot of data, and existing blockchains are not equipped to store and index it.

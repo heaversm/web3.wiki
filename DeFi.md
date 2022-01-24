@@ -51,6 +51,18 @@ Decentralized Finance
 - Portugal offers 0% capital gains tax treatment on crypto, doesn’t tax foreign income, and has been recruiting crypto innovators. 
 - Within the US, cities like Miami and states like Wyoming have been building crypto safe havens.
 
+
+## Trading
+
+### Reducing Gas Fees
+
+- Simulate transactions to estimate gas fees using something like [DeFiSaver](https://defisaver.com/)
+- Optimize your timing based on lower times of network congestion. View [live gas charts](https://ethereumprice.org/gas/)
+- Lump transactions in together - for example by moving funds to one wallet and locking them in a new exchange all at once vs out of separate wallets.
+- Batch with others using dApps like [KeeperDao](https://app.keeperdao.com/)
+- Use Layer2's like [Optimism](https://www.optimism.io/) or [Polygon](https://polygon.technology/). You can teleport funds via a service like [teleportr](https://portr.xyz/)
+-
+
 ## Links
 
 - [Paxos](https://paxos.com/) - Payments Infrastructure

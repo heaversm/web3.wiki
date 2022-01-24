@@ -48,8 +48,14 @@ Money is a debt ledger with three sub-functions:
 2. Means of payment
 3. Unit of account.
 
+##### Nakamoto Coefficient
+Measures the speed of a network. The minimum number of entities in a given subsystem required to get to 51% of the total capacity. It is really a measure of censorship resistance. 
+
 ##### Non-Fungible Token (NFT)
 A pointer to a unique blockchain transaction
+
+###### Optimistic Rollup
+Notarize transactions by sending their state to Ethereum to reduce number of transactions and optimize gas fees. e.g. [Optimism](https://www.optimism.io/)
 
 ###### Protocol Controlled Value (PCV)
 stablizes currencies to dollar		
@@ -97,3 +103,6 @@ Total value locked represents the number of assets that are currently being stak
 
 ##### Web3
  The stack of protocols that enable fully decentralized applications.
+
+##### ZK Rollups
+Bundle thousands of transactions into one cryptographic validity proof (SNARK). e.g. [Starkware](https://starkware.co/)

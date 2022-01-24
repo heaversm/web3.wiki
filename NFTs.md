@@ -21,7 +21,7 @@ An NFT can be:
 - a digital item in an experience (virtual sword in a MMORPG)
 - a profile picture on social media (BAYC, CryptoPunks), 
 - a new digital art piece (Beeple / Grimes, 
-- music / music videos (e.g. new Deadmau5 track)
+- music / music videos (see [Catalog](https://beta.catalog.works/))
 - a plot of land in the metaverse (e.g. Virtual real estate in Decentraland)
 - your data record on Facebook (or a tweet by Dallas Mavericks owner and entrepreneur Mark Cuban). 
 - a digital receipt for physical property
@@ -38,6 +38,17 @@ If a big part of our future lives are spent living in global, virtual, interconn
 ## Issues
 #####  Expensive for all but the early adopters
  It will take time to get NFT fractionalization right, and I predict we’ll see some seismic blowups from projects that overestimate the value of their collateral
+
+ ##### Regulation of NFTs as an Investment
+
+ So far, regulators have given little indication of how they see NFTs and whether they fulfill the four prongs of the “Howey Test,” which determines whether an asset is a security. To meet the bar, the following criteria must be met:    
+
+1.  Money (or a money equivalent) was invested
+2.  It was invested into a “common enterprise” 
+3.  This investment carries a “reasonable expectation of profits”
+4.  Such profits are derived from the efforts of others
+
+([source](https://www.readthegeneralist.com/briefing/opensea))
 
  ### Advancements
 

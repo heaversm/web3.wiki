@@ -119,4 +119,4 @@ There will be incentives for open, user-generated data, breaking up data silos, 
 ## NFTs
 
 ##### New Types of NFTs
-Music and “intelligent” NFTs are worth watching.
+Music and “intelligent” NFTs with AI integrations. 
