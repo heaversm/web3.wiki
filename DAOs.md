@@ -12,6 +12,8 @@ DAOs are fluid online communities whose assets are managed by the community’s 
 - 7) preventing collusion
 -  8) incentivizing bottom up community participation
 
+DAOs provide jobs, give to charity, fund initiatives, contribute to political campaigns, and throw great parties ([source](https://www.readthegeneralist.com/briefing/crypto-2022))
+
 ## Challenges
 
 **Voter apathy and collusion** - [Orca Protocol](https://showcase.ethglobal.com/marketmake/orca-protocol) is working on one of the cooler implementations I’ve seen. They leverage NFTs as access tokens that give members to a “pod” some discrete responsibilities and DAO treasury rights. It’s really as simple as electing sub-committees and holding them accountable for results on a periodic basis.
@@ -19,6 +21,13 @@ DAOs are fluid online communities whose assets are managed by the community’s 
 **Diversity** - By design DAOs reward the early adopters and “in-crowd” first. That they formalize what we already know about governance: those with the money make the rules. Giving communities better treasury analytics could greatly improve their governance decision making process.
 
 [DISCO]([If I Only had a Heart: a DisCO Manifesto](https://disco.coop/manifesto/)): A Feminist Alternative to DAOs
+
+## Solutions
+
+**Token weighted voting** : A move from token-based voting and toward other mechanisms that distribute governance power based on merit, required context for decision-making, and expertise.
+
+**Connecting Right People to Right Projects**: Platforms such as [Station](https://www.station.express/)
+
 
 ## Social 
 

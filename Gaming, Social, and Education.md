@@ -20,6 +20,7 @@ Ethereum’s top three revenue producing apps in the past quarter:
 
 • Participants are able to take their skins, vehicles and goods to other virtual worlds, e.g. [the dematerialised](https://thedematerialised.com/shop)
 
+[Render Network](https://rendertoken.com/) will make use of latent GPUs for rendering of the metaverse
 
 
 ## Loot

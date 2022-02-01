@@ -1,5 +1,9 @@
 # Predictions
 
+## Interoperability
+
+DeFi will edge into NFTs on the lending and collateral side. NFTs will flirt with DeFi mechanics. NFTs will bend into membership cards and social communities, with social tokens acting as a community's internal incentive mechanism. ([Source](https://www.readthegeneralist.com/briefing/crypto-2022))
+
 ## Infrastructure
 
 ##### Need for increased transactional capacity of Bitcoin
@@ -82,7 +86,35 @@ Property Rights could be certified by encryption, not the state. Intellectual pr
 ## Identity
 
 ##### Real World Credentials
-NFTs will be the technical backbone that ports your real world credentials and identifiers to the new world. You won’t need to enter your driver’s license every time you need to prove your identity - your digital signature will unlock access to the NFT of your license, or your health record, or your insurance.
+NFTs will be the technical backbone that ports your real world credentials and identifiers to the new world. You won’t need to enter your driver’s license every time you need to prove your identity - your digital signature will unlock access to the NFT of your license, or your health record, or your insurance. (messari).
+
+The wallets of 2022 won't be crypto wallets. They'll be **native** **web3 wallets** — built for identity, navigation, personalization, and media. ([source](https://www.readthegeneralist.com/briefing/crypto-2022)). 
+
+Web2 will fight for consumer attention, while Web3 will fight to build the guardrails of legitimacy and invite a whole new class of workers to help them get there (Tina He, co-founder of 0xStation).
+
+[Ceramic](https://developers.ceramic.network/learn/use-cases/), [SpruceID](https://spruceid.com/) - own your data:
+
+**Decentralized Identity**
+- Connect wallets
+- Decentralized Identifiers (DIDs)
+- Profiles & Social Grpahs
+- Data Storage
+- Reputation systems
+
+**Decentralized Databases**
+
+- User data & UGC
+- User activity / history
+- Application data and local storage
+
+**Semantic Web**
+**Remixable Content**
+
+
+
+
+
+##### Wallets are becoming a place where people want to spend time.
 
 ##### Crypto Biometrics
 [Worldcoin](https://worldcoin.org/) wants to tie retinal scans to a unique verified identity. They use zero knowledge cryptography to secure the identities on-chain, and an incentivized network of “Orb Operators” to onboard new users $10 at a time in return for looking into the metal scanners built by OpenAI. The goal is a singular world currency.
@@ -96,7 +128,9 @@ If your crypto wallets become universal digital identification, then NFTs will r
 ##### Namespaces
 Registries like ENS and Handshake make digital wallets more interoperable and trustworthy. Nearly half a million ENS names were registered before the protocol’s billion dollar airdrop to its early users last month, and it’s conceivable that the network could rival or surpass centralized DNS maintainers like Verisign ($27 billion market cap, 85% of the world's 200 million websites) one day. 
 
+##### Pseudonymity
 
+Privacy and security reasons for pseudonymity (Balaji Srinivasan has [discussed extensively](https://youtu.be/urtXRg9Nl3k)), as well as social dynamics, identity expression, culture, celebrity. Pseudonymity allows identity to become contextual rather than fixed.
 
 
 ## Community
@@ -120,3 +154,5 @@ There will be incentives for open, user-generated data, breaking up data silos, 
 
 ##### New Types of NFTs
 Music and “intelligent” NFTs with AI integrations. 
+
+[Altered State Machine](https://www.alteredstatemachine.xyz/) (ASM) is building a protocol to add enhanced AI abilities to NFT projects, using NFTs to train AIs. In the example of an "Agent" NFT - you would train its attributes (speed, strength, size) and those learnings would be owned by you, the NFT owner.

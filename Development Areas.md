@@ -53,3 +53,9 @@
 ## Opportunities
 
 - We should accept the premise that people will not run their own servers by designing systems that can distribute trust without having to distribute infrastructure
+- Interoperable assets between games or environments (Mass Effect decisions and credits)
+- Ability to continue an experience across platforms (Assassin's Creed from PC to Platstation)
+- Decentralized data storage immune to outages
+- Data Sovereignty - You own your data not the corporation (Brave BAT)
+- DeSci - Decentralized science, aims to make scientific innovation more open, visible, and frictionless, all the way from publishing to funding ( [Molecule](https://www.molecule.to/), [VitaDAO](https://www.vitadao.com/))
+- **Immutable Data**.  [Arweave](https://www.arweave.org/) is the library that hosts the books, while protocols like [The Graph](https://thegraph.com/en/) and [Kyve](https://www.kyve.network/) serve like librarians helping to index and query the books we need.

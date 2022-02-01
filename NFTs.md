@@ -61,5 +61,15 @@ NFT assets can be filtered by their attributes - what they wear, how they look, 
 **Interoperability**
 The NFT can be used across different environments and experiences.
 
+
+## Music
+
+Artists () [Daniel Allan](https://twitter.com/imdanielallan) and [Haleek Maul](https://twitter.com/HaleekMaul) to [Nas](https://twitter.com/Nas) and [3LAU](https://twitter.com/3LAU)) are tokenizing audio files.  
+
+-   [Catalog](https://beta.catalog.works/) was the first major platform to tokenize audio files by building on Zora.
+-   [Sound](https://www.sound.xyz/) lets musicians share new music by releasing a set of numbered NFTs, which allow listeners to support their favorite artists. 
+-   [Royal](https://royal.io/) gives fans the ability to collect NFTs with a direct claim on royalties.
+
+
 ## Links
 - [Opensea](https://opensea.io/)
