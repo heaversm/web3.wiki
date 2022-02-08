@@ -1,4 +1,4 @@
-	# Resources
+# Resources
 
 ## News
 ### Blogs
@@ -27,9 +27,31 @@
 - [Defi Saver](https://defisaver.com/) - track all your DeFi positions from one place
 - [Chain.link](https://chainid.link/?network=optimism) - Automates network integration into a wallet(like optimism to metamask)
 
+## Good Examples
+
+[Hyperledger project](https://www.hyperledger.org/) - non profit organization that brings together all the necessary resources and infrastructure to ensure thriving and stable ecosystems around open source software blockchain projects.
+
 ## Alternatives
 
-### Data Storage
+### Messaging
+
+[Matrix](https://matrix.org/) - Interoperable protocol for encrypted messaging, VOIP, and real-time data amongst different apps backed by a non-profit.
+
+### Data 
 
 [Solid](https://solidproject.org/) - Store data in decentralized data pods, grant privileged access. From Tim Berners Lee.
+
+[IPFS](https://ipfs.io/) - Distributed file storage
+
+[BitTorrent](https://en.wikipedia.org/wiki/BitTorrent) - File sharing
+
+### Social
+
+[ActivityPub](https://www.w3.org/TR/activitypub/) - w3c spec for an open, decentralized social networking protocol
+
+[WebRTC](https://en.wikipedia.org/wiki/WebRTC) - Browser to browser data transfer
+
+
+
+
 

@@ -57,6 +57,7 @@ A pointer to a unique blockchain transaction
 ###### Optimistic Rollup
 Notarize transactions by sending their state to Ethereum to reduce number of transactions and optimize gas fees. e.g. [Optimism](https://www.optimism.io/)
 
+
 ###### Protocol Controlled Value (PCV)
 stablizes currencies to dollar		
 

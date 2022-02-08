@@ -23,6 +23,10 @@ Ethereum’s top three revenue producing apps in the past quarter:
 [Render Network](https://rendertoken.com/) will make use of latent GPUs for rendering of the metaverse
 
 
+## Axie Infinity
+
+[Yield](https://twitter.com/yieldguild) - allows you to "rent" Axies in order for a share of the SLP.
+
 ## Loot
 [Loot](https://twitter.com/dhof/status/1431316631934967815?s=20), from Vine creator Dom Hoffman is 8,000 NFTs full of words that depict “randomized adventurer gear.” Short sword, divine robe of the fox, etc., divided into "bags". It's like a deck of cards - with ingenuity it becomes the foundation for thousands of games.
 

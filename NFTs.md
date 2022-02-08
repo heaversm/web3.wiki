@@ -61,6 +61,29 @@ NFT assets can be filtered by their attributes - what they wear, how they look, 
 **Interoperability**
 The NFT can be used across different environments and experiences.
 
+**Non-Transferable Tokens**
+Driver’s licenses, diplomas, certifications, proof of attendance, etc. "Soulbound" NFTs lock in provenance, and can not be sold.
+
+**NFTs for temporary access**
+Because NFTs can unlock temporary access—like entry to conferences—markets for short-term lending are emerging. StubHub, but for NFTs.
+
+**Bounties for Everything**
+
+**NFT Activism**
+Communities where NFT ownership supports political causes. Environmental NFT collectives where sales are directed towards lobbying efforts, and those efforts are coordinated by a community DAO.
+
+**Incentivizing Group Behavior to Drive Adoption**
+
+**Fractionalizing and Borrowing against your NFTs**
+Liquidity, reduced reliance on whales. ([Niftex](https://niftex.com/))
+
+**Insights and participation in Innovation of Products by NFT holders**
+
+**Learn to Earn and Educate to Earn**
+
+
+
+
 
 ## Music
 
