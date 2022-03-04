@@ -42,6 +42,16 @@ Ethereum gets around this with sharding - introducing 64 shard chains which vali
 
 Solana uses proof of history. Utilizing Proof of History creates a historical record that p**roves that an event has occurred at a specific moment in time**. Whereas other blockchains require validators to talk to one another in order to agree that time has passed, each Solana validator maintains its own clock by encoding the passage of time in a simple SHA-256, sequential-hashing verifiable delay function (VDF). Because PoH enables predictability -- there won’t be delays waiting for other validators -- validators can take turns in a pre-scheduled “[leader rotation](https://docs.solana.com/cluster/leader-rotation).”
 
+#### Solana Protocol Advancements
+-   **Proof-of-history** - **PoH makes the entire network more efficient and faster** because nodes do not have to communicate to validate a block. Instead, they all have to agree on the time order of the [events](https://beincrypto.com/learn/top-blockchain-cryptocurrency-events-2020/) registered on the chain
+-   **Tower pBFT**  - practical Byzantine fault tolerance reduces network communication
+-   **Gulf Stream** - The system pushes transaction catching and forwarding to the end of the network. This allows validators to reduce confirmation times, execute transactions ahead of time, and reduce the memory load coming from the unconfirmed transaction pool.
+-   **Turbine**
+-   **Sealevel** 
+-   **Pipelining**  - optimised way of processing the stream of input data
+-   **Cloudbreak** - Solana uses memory-mapped files and sequential operations to aid the network’s scalability. 
+-   **Archivers** - used for storing data. They download the data from the consensus validators. The PoH technology allows the implementation of proof-of-replication (PoRep), for batch verification, across millions of Replicator nodes around the world. Archivers tell the network how many bytes they have available for storage. Based on the total available storage of Archivers and the number of Replicator identities, the network divides the ledger into the right pieces to match the replication rate and fault tolerance.
+
 Solana Services to companies include:
 
 -   **Smart Contract Audits**. Solana Labs trains and assists third-party auditors to audit projects and make sure that they’re safe. 

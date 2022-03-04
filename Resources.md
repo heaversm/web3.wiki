@@ -53,5 +53,7 @@
 
 
 
+## Education
 
+[Polygon Academy](https://academy.polygon.technology/module-5-beginner-tutorials/mint-an-nft)
 

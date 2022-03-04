@@ -14,6 +14,31 @@ NFTs are:
 - Transferable
 
 
+### Classes
+
+1.  **Signifier-value mental models** 
+	- right to represent a thing - You can post this asset as your PFP.
+2.  **Agency-value mental models**
+	- right to do something with a thing - digital asset gives access to real world asset.
+3.  **Right-to-future-rights mental models**
+	- right to expect a certain thing in a certain environment
+([source](https://studio.ribbonfarm.com/p/magic-beans))
+
+### Rights
+
+1.  **Representation rights**: the right to “claim” a thing as yours in a social context
+    
+2.  **Behavioral rights**: the right to shape how a thing behaves in a social context
+    
+3.  **Option rights**: the right to actually do things with a thing in a social context
+([source](https://studio.ribbonfarm.com/p/magic-beans))
+
+
+### Value
+
+The value of NFTs are not in possession - you can right click a bored apes NFT and save it. NFTs have no DRM. Their value is in social context, just like the Mona Lisa's value is not in the painting itself but in all of the ways people clamor to see it, to display its likeness, to use it in other social contexts like movies. An NFT operationalizes, at the earliest possible level, your right to future uses of an object - and allows you to gain investment with few, if any, resources, or buy in before something is too expensive to own.
+
+
 ## Uses
 
 An NFT can be:
@@ -50,6 +75,8 @@ If a big part of our future lives are spent living in global, virtual, interconn
 
 ([source](https://www.readthegeneralist.com/briefing/opensea))
 
+
+
  ### Advancements
 
 **Integrated Minting in Creation Tools** 
@@ -83,11 +110,10 @@ Liquidity, reduced reliance on whales. ([Niftex](https://niftex.com/))
 
 
 
-
-
 ## Music
 
-Artists () [Daniel Allan](https://twitter.com/imdanielallan) and [Haleek Maul](https://twitter.com/HaleekMaul) to [Nas](https://twitter.com/Nas) and [3LAU](https://twitter.com/3LAU)) are tokenizing audio files.  
+- Artists
+	- [Daniel Allan](https://twitter.com/imdanielallan) and [Haleek Maul](https://twitter.com/HaleekMaul) to [Nas](https://twitter.com/Nas) and [3LAU](https://twitter.com/3LAU)) are tokenizing audio files.  
 
 -   [Catalog](https://beta.catalog.works/) was the first major platform to tokenize audio files by building on Zora.
 -   [Sound](https://www.sound.xyz/) lets musicians share new music by releasing a set of numbered NFTs, which allow listeners to support their favorite artists. 

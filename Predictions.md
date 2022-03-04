@@ -88,6 +88,8 @@ Property Rights could be certified by encryption, not the state. Intellectual pr
 ##### Real World Credentials
 NFTs will be the technical backbone that ports your real world credentials and identifiers to the new world. You won’t need to enter your driver’s license every time you need to prove your identity - your digital signature will unlock access to the NFT of your license, or your health record, or your insurance. (messari).
 
+**Own Your Own Health Data**: [Baylor research proposes](https://www.science.org/doi/10.1126/science.abm2004) that patients owning health data and giving privileged access could transform health info exchange.
+
 The wallets of 2022 won't be crypto wallets. They'll be **native** **web3 wallets** — built for identity, navigation, personalization, and media. ([source](https://www.readthegeneralist.com/briefing/crypto-2022)). 
 
 Web2 will fight for consumer attention, while Web3 will fight to build the guardrails of legitimacy and invite a whole new class of workers to help them get there (Tina He, co-founder of 0xStation).
@@ -97,7 +99,7 @@ Web2 will fight for consumer attention, while Web3 will fight to build the guard
 **Decentralized Identity**
 - Connect wallets
 - Decentralized Identifiers (DIDs)
-- Profiles & Social Grpahs
+- Profiles & Social Graphs
 - Data Storage
 - Reputation systems
 

@@ -12,7 +12,6 @@ An internet community with a balance sheet (e.g. [FWB](https://www.fwb.help/)).
 
 ##### Decentralization
 
-
 ##### De-Fi
 
 ##### DID
@@ -57,6 +56,9 @@ A pointer to a unique blockchain transaction
 ###### Optimistic Rollup
 Notarize transactions by sending their state to Ethereum to reduce number of transactions and optimize gas fees. e.g. [Optimism](https://www.optimism.io/)
 
+##### Oracle
+
+Decentralized oracle networks (DONs) enable the creation of [hybrid smart contracts](https://blog.chain.link/hybrid-smart-contracts-explained/), where on-chain code and off-chain infrastructure are combined to support advanced dApps that react to real-world events. ([source](https://chain.link/education/blockchain-oracles))
 
 ###### Protocol Controlled Value (PCV)
 stablizes currencies to dollar		

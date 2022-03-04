@@ -49,7 +49,7 @@ DAO analytics help reveal where there are inequalities ([DeepDAO](https://www.de
 
 **Token weighted voting** : A move from token-based voting and toward other mechanisms that distribute governance power based on merit, required context for decision-making, and expertise.**
 
-###### Job Security and Benefits - 
+###### Job Security and Benefits -
 
 ([Opolis](https://opolis.co/))
 
