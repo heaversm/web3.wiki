@@ -12,6 +12,16 @@ Distributed Cooperative Organizations
 
 ### Principles
 
+- Socio-environmentally oriented
+-  Multi-constituent
+-  Commons-creating
+-  Transnational
+-  Care work-based
+-  Value reimagined
+-  Federated
+
+
+
 **Open Value Accounting**: Reward meaningful contribution over wage labor. Contributions to a shared project are documented to allow retrospective analysis of the distributions of effort and labor, and enable better and more fair distributions of incomes.
 
 **Guided by not by profit but by social and environmental priorities**
@@ -64,3 +74,5 @@ DisCO networks are characterized by:
 - Horizontal federation through nodes
 -  Permissionless forms of action (where design protocols reflect prior “constitutional” parameters for action)
 - Practice and continual iteration of the DisCO principles
+
+	
